@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="upms.controller.DashboardController" alignment="CENTER" spacing="20" style="-fx-padding: 40;">
+    <Label text="Dashboard" style="-fx-font-size: 24px;" />
+    <Button fx:id="bookMgmtBtn" text="Book Management" onAction="#handleBookMgmt" minWidth="200" />
+    <Button fx:id="borrowReturnBtn" text="Borrow / Return Books" onAction="#handleBorrowReturn" minWidth="200" />
+</VBox>

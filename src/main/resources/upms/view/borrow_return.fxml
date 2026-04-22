@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="upms.controller.BorrowReturnController">
+    <top>
+        <Label text="Borrow / Return Books" style="-fx-font-size: 20px; -fx-padding: 10;" />
+    </top>
+    <center>
+        <TableView fx:id="bookTable">
+            <columns>
+                <TableColumn fx:id="titleCol" text="Title" />
+                <TableColumn fx:id="authorCol" text="Author" />
+                <TableColumn fx:id="isbnCol" text="ISBN" />
+                <TableColumn fx:id="availCol" text="Available" />
+            </columns>
+        </TableView>
+    </center>
+    <bottom>
+        <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10;">
+            <Button text="Borrow Selected" onAction="#handleBorrow" />
+            <Button text="Return Selected" onAction="#handleReturn" />
+        </HBox>
+    </bottom>
+</BorderPane>

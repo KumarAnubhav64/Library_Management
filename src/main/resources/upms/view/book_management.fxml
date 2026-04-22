@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="upms.controller.BookManagementController">
+    <top>
+        <Label text="Book Management" style="-fx-font-size: 20px; -fx-padding: 10;" />
+    </top>
+    <center>
+        <TableView fx:id="bookTable">
+            <columns>
+                <TableColumn fx:id="titleCol" text="Title" />
+                <TableColumn fx:id="authorCol" text="Author" />
+                <TableColumn fx:id="isbnCol" text="ISBN" />
+                <TableColumn fx:id="totalCol" text="Total Copies" />
+                <TableColumn fx:id="availCol" text="Available" />
+            </columns>
+        </TableView>
+    </center>
+    <bottom>
+        <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10;">
+            <TextField fx:id="titleField" promptText="Title" />
+            <TextField fx:id="authorField" promptText="Author" />
+            <TextField fx:id="isbnField" promptText="ISBN" />
+            <TextField fx:id="totalField" promptText="Total Copies" />
+            <Button text="Add Book" onAction="#handleAddBook" />
+            <Button text="Update Selected" onAction="#handleUpdateBook" />
+            <Button text="Delete Selected" onAction="#handleDeleteBook" />
+        </HBox>
+    </bottom>
+</BorderPane>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="upms.controller.DashboardController">
+    <top>
+        <Label text="Dashboard" style="-fx-font-size: 20px; -fx-padding: 10;" />
+    </top>
+    <center>
+        <TableView fx:id="projectTable">
+            <columns>
+                <TableColumn text="Title" />
+                <TableColumn text="Deadline" />
+                <TableColumn text="Status" />
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
